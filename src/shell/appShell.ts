@@ -2,6 +2,7 @@ import type { RuntimeInfo } from "../platform";
 import { el, setChildren, svgEl } from "../ui/dom";
 import { NAV_SECTIONS, type SectionId } from "./navigation";
 import { createOfflineDisclosure } from "./offlineDisclosure";
+import { createSimplifyView } from "../views/simplifyView";
 
 export interface AppShellController {
   activeSection: SectionId;
@@ -267,7 +268,9 @@ export function mountAppShell(
 
   for (const section of NAV_SECTIONS) {
     const spec = sectionSpecs[section.id];
-    const panel = createPlaceholderPanel(section.id, spec.title, spec.lead, spec.cards);
+    const panel = section.id === "simplify"
+      ? createSimplifyView()
+      : createPlaceholderPanel(section.id, spec.title, spec.lead, spec.cards);
     panels.set(section.id, panel);
     mainContainer.appendChild(panel);
   }
