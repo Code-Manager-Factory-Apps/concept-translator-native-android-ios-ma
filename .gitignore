@@ -1,6 +1,9 @@
 .lanes/
+dist/
 node_modules/
 target/
+src-tauri/gen/android/
+src-tauri/gen/apple/
 .DS_Store
 __pycache__/
 .dart_tool/
