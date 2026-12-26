@@ -1,5 +1,7 @@
 use serde::Serialize;
 
+mod pdf;
+
 #[derive(Debug, Serialize)]
 #[serde(rename_all = "camelCase")]
 pub struct RuntimeInfo {
@@ -22,7 +24,7 @@ fn get_runtime_info() -> RuntimeInfo {
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
-        .invoke_handler(tauri::generate_handler![get_runtime_info])
+        .invoke_handler(tauri::generate_handler![get_runtime_info, pdf::export_card_pdf, pdf::save_card_pdf])
         .run(tauri::generate_context!())
         .expect("error while running Concept Translator");
 }

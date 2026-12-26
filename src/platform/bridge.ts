@@ -89,7 +89,7 @@ export async function shareOrDownloadBlob(
   filename: string,
   title: string,
   text?: string
-): Promise<"shared" | "downloaded"> {
+): Promise<"shared" | "downloaded" | "cancelled"> {
   if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
     const file = new File([blob], filename, { type: blob.type || "application/octet-stream" });
     const shareData: ShareData = { title, text, files: [file] };
@@ -98,8 +98,8 @@ export async function shareOrDownloadBlob(
         await navigator.share(shareData);
         return "shared";
       } catch (err) {
-        if (err instanceof Error && err.name === "AbortError") {
-          return "shared";
+        if (typeof err === "object" && err !== null && "name" in err && err.name === "AbortError") {
+          return "cancelled";
         }
       }
     }
