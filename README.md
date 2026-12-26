@@ -13,6 +13,9 @@ Apple permission purpose strings are in `src-tauri/Info.plist`; sandbox network 
 - `npm test` runs the Vitest unit and integration suite, including the shell E2E journey.
 - `npm run build` type-checks and builds the standalone web app.
 - `npm run audit:security` checks the current source for unsafe DOM assignment, eval, embedded credentials, the Tauri runtime guard, and strict CSP directives.
-- `cargo test --manifest-path src-tauri/Cargo.toml` runs the Rust test suite.
+- `npm run check:tauri` checks the native app against the committed Cargo lockfile.
+- `npm run cargo -- test` runs the Rust test suite.
+
+The Cargo scripts run in `src-tauri` and use Cargo’s default user cache (`~/.cargo`) when the configured `CARGO_HOME` is read-only. For a direct check in a POSIX shell, run `CARGO_HOME="$HOME/.cargo" cargo check --locked --manifest-path src-tauri/Cargo.toml`.
 
 See [docs/release-verification.md](docs/release-verification.md) for lane verification and remaining release gates.
