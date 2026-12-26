@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSLocalNetworkUsageDescription</key>
+  <string>Concept Translator uses your local network only when you choose to pair with a nearby study buddy and share a card.</string>
+  <key>NSBonjourServices</key>
+  <array><string>_concept-translator._tcp</string></array>
+  <key>NSCameraUsageDescription</key>
+  <string>Use the camera when you choose to scan a study buddy pairing QR code.</string>
+  <key>NSSpeechRecognitionUsageDescription</key>
+  <string>Convert speech to text when you choose voice input for a concept question.</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Capture speech when you choose voice input for a concept question.</string>
+</dict>
+</plist>

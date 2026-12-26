@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Concept Translator</title>
+  <desc id="desc">Two overlapping conversation cards with a clear path between a question and an idea.</desc>
+  <defs>
+    <linearGradient id="ground" x2="1" y2="1"><stop stop-color="#26346f"/><stop offset="1" stop-color="#141d48"/></linearGradient>
+    <linearGradient id="card" x2="0.9" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#e8edff"/></linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#ground)"/>
+  <circle cx="390" cy="112" r="44" fill="#f7b844" opacity=".17"/>
+  <path d="M108 132c0-22 18-40 40-40h184c22 0 40 18 40 40v112c0 22-18 40-40 40h-70l-48 40v-40h-66c-22 0-40-18-40-40z" fill="#f7b844"/>
+  <path d="M140 158h164M140 190h120" fill="none" stroke="#25336d" stroke-width="15" stroke-linecap="round"/>
+  <path d="M156 264h210c23 0 42 19 42 42v72c0 23-19 42-42 42h-30v39l-47-39H156c-23 0-42-19-42-42v-72c0-23 19-42 42-42z" fill="url(#card)"/>
+  <path d="M165 310h153M165 342h116" fill="none" stroke="#384887" stroke-width="15" stroke-linecap="round"/>
+  <path d="m347 315 8 16 17 2-12 11 3 17-16-9-15 9 3-17-12-11 17-2z" fill="#f2a928"/>
+</svg>

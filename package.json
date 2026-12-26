@@ -9,6 +9,9 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "test:e2e": "vitest run tests/e2e",
+    "audit:security": "node scripts/security-audit.mjs",
+    "icons:generate": "python3 assets/brand/generate-icons.py",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
