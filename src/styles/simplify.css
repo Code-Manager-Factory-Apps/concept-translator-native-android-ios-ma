@@ -1,0 +1,24 @@
+.simplify-panel { display: grid; gap: 18px; }
+.simplify-panel .surface-card { min-width: 0; }
+.simplify-label { display: block; margin: 18px 0 7px; font-weight: 700; }
+.simplify-input { display: block; width: 100%; min-height: 180px; resize: vertical; padding: 14px; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); background: var(--bg-canvas); line-height: 1.6; }
+.simplify-hint, .term-instruction { margin: 6px 0; color: var(--text-muted); font-size: .86rem; }
+.simplify-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 12px; }
+.simplify-actions input[type="file"] { max-width: 100%; font-size: .9rem; }
+.level-control { display: grid; grid-template-columns: auto auto; align-items: center; gap: 4px 10px; font-weight: 650; }
+.level-control input { grid-column: 1 / -1; width: min(250px, 70vw); accent-color: var(--brand-primary); }
+.sample-list { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
+.sample-button, .btn-secondary { border: 1px solid var(--border-subtle); border-radius: var(--radius-pill); padding: 7px 12px; background: var(--bg-surface); cursor: pointer; }
+.sample-button:hover, .btn-secondary:hover { border-color: var(--brand-primary); }
+.simplify-status { min-height: 1.5em; margin: 14px 0 0; color: var(--status-ok); font-weight: 650; }
+.readability-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.readability-card, .rewrite-card { min-width: 0; padding: 18px; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); background: var(--bg-surface); }
+.readability-card h3, .rewrite-card h3 { margin: 0 0 8px; }
+.readability-card p { margin: 5px 0; color: var(--text-secondary); font-size: .92rem; }
+.readability-card .readability-main { color: var(--brand-primary); font-size: 1.2rem; font-weight: 750; }
+.rewrite-card { margin-top: 14px; }
+.simplify-output { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 1.05rem; line-height: 1.75; }
+.jargon-chip { display: inline; border: 0; border-bottom: 2px dotted var(--brand-primary); padding: 0; margin: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.jargon-chip:hover { background: color-mix(in srgb, var(--brand-primary) 10%, transparent); }
+.jargon-meaning { display: inline-block; margin: 2px 6px; padding: 3px 8px; border-radius: 8px; background: var(--status-ok-soft); color: var(--text-primary); font-size: .88rem; }
+@media (max-width: 600px) { .readability-grid { grid-template-columns: 1fr; } }
